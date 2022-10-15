@@ -16,3 +16,18 @@ Juan se hara cargo de definir la idea del mapa del sitio.
 Christopher maneja el repositorio, Kanban y el formulario IEEE-830.
 Facundo no pudo estar presente, va a estar sumandose en alguna de las tareas, se estara definiendo en la semana.
 
+## Correcciones Sprint 0:
+
+Estimados,
+luego de evaluar su proyecto les presento los puntos evaluados y la devolución:
+
+- Logra conectarse al repositorio GitHub (colaboradores) CORRECTAMENTE.
+- Logra agregar Issues como Historia de Usuarios, INCORRECTO, se solicita agregar mínimo 20.
+- Logra agregar Milestone por Sprints: INCORRECTO. Se debe agregar un hito o milestone, que englobe el sprint.
+- Logra realizar Commit: CORRECTAMENTE.
+- Logra crear Wiki con registro de ceremonias (daily, review, retrospective) y novedades del equipo: INCORRECTO.
+- Respeta Nomenclatura de las isuee sugeridas: INCORRECTO, ya que no se crearon issues.
+- Se asigna y distribuye isuee a cada miembro del equipo: INCORRECTO, ya que no se crearon issues.
+- Logra documentar el proyecto mediante en IEEE 830 para el cliente: CORRECTO, se deben agregar más historias de usuarios y las deben cargar en issues.
+- Utiliza kanban (Product Backlog, ToDo, In process, Finished): CORRECTAMENTE.
+
