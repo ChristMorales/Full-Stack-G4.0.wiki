@@ -1,5 +1,8 @@
 # Full-Stack-G4.0
 ## Sprint 0
+
+### Sprint Planning
+
 Nos reunimos de forma virtual, pusimos en común conceptos e ideas acerca del proyecto. Rent-cars tendra una pagina web desde la cual se podran visualizar los servicios que tendremos disponibles, definiremos el alcance y las formas dentro de los proximos 7 dias. Posibles servicios:
 
 * Alquiler de autos por tiempo limitado.
@@ -16,7 +19,7 @@ Juan se hara cargo de definir la idea del mapa del sitio.
 Christopher maneja el repositorio, Kanban y el formulario IEEE-830.
 Facundo no pudo estar presente, va a estar sumandose en alguna de las tareas, se estara definiendo en la semana.
 
-## Correcciones Sprint 0:
+### Review - Correcciones Sprint 0:
 
 Estimados,
 luego de evaluar su proyecto les presento los puntos evaluados y la devolución:
@@ -31,3 +34,6 @@ luego de evaluar su proyecto les presento los puntos evaluados y la devolución:
 - Logra documentar el proyecto mediante en IEEE 830 para el cliente: CORRECTO, se deben agregar más historias de usuarios y las deben cargar en issues.
 - Utiliza kanban (Product Backlog, ToDo, In process, Finished): CORRECTAMENTE.
 
+### Retrospective
+
+![image](https://user-images.githubusercontent.com/88733836/196010852-10d45814-3677-49dc-8fce-97120eec2a0d.png)
