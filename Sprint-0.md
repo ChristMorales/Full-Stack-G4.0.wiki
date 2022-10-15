@@ -9,7 +9,7 @@ Nos reunimos de forma virtual, pusimos en común conceptos e ideas acerca del pr
 * Alquiler de 4x4.
 * Seguros, asistencia al viajero, etc.
 
-### Division de tareas:
+### Daily - Division de tareas:
 
 Augusto y Gonzalo se encargaran de definir las US, y formalizar los requerimientos.
 Juan se hara cargo de definir la idea del mapa del sitio.
