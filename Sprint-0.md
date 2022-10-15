@@ -1,6 +1,3 @@
-# Full-Stack-G4.0
-## Sprint 0
-
 ### Sprint Planning
 
 Nos reunimos de forma virtual, pusimos en común conceptos e ideas acerca del proyecto. Rent-cars tendra una pagina web desde la cual se podran visualizar los servicios que tendremos disponibles, definiremos el alcance y las formas dentro de los proximos 7 dias. Posibles servicios:
