@@ -1,1 +1,1 @@
-https://github.com/ChristMorales/Full-Stack-G4.0/wiki
+https://christmorales.github.io/Full-Stack-G4.0/Proyecto%20Integrador/Vistas/principal.html
